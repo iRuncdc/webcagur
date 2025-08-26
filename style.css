@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+  }
+  .hero {
+    background: linear-gradient(90deg, #6d0019, #1a001f);
+    color: white;
+    padding: 100px 0;
+  }
+  .hero h1 {
+    font-weight: bold;
+  }
+  .section-alt {
+    background-color: #000;
+    color: white;
+    padding: 60px 0;
+  }
+  .btn-main {
+    background-color: #b50000;
+    color: #fff;
+    border-radius: 25px;
+    padding: 10px 25px;
+  }
+  .btn-main:hover {
+    background-color: #8b0000;
+  }
+  .navbar-brand span {
+    color: #b50000;
+    font-weight: bold;
+  }
+

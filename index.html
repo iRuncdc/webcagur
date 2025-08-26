@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Cagur</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link href="style.css" rel="stylesheet">
+</head>
+<style>
+  /* Loading screen */
+     /* Loading screen */
+     #loading {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(255, 255, 255, 0.95); /* semi transparan */
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+    }
+    #content {
+      display: none;
+    }
+  </style
+</style>
+<body>
+    <div id="loading" class="animate__animated animate__fadeIn">
+        <div class="spinner-border text-danger mb-3" role="status" style="width: 4rem; height: 4rem;">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <h2 class="animate__animated animate__pulse animate__infinite">Loading...</h2>
+      </div>
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#"><span>Cagur</span>Polisi</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="soon.html">Profil & Mission</a></li>
+        <li class="nav-item"><a class="nav-link" href="soon.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="soon.html">WA xxxx</a></li>
+        <li class="nav-item"><a class="btn btn-main ms-2" href="soon.html">HUBUNGI KAMI</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="container text-start">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <b>No.1 karanjut</b>
+        <h1>Kami Menciptakan Pelatihan cagur polisi kanjut</h1>
+        <p></p>
+        <a href="soon.html" class="btn btn-main">Minta Penawaran ⬇</a>
+      </div>
+      <div class="col-md-6">
+        <img src="cagur raka.jpg" class="img-fluid rounded-3 shadow" alt="Trainer">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section Alternating -->
+<section class="py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="cagur raka.jpg" class="img-fluid rounded-3 shadow" alt="Pelatihan">
+      </div>
+      <div class="col-md-6">
+        <h3>Transformasi cagur jadi mahasiswa</h3>
+        <p>Kami Menciptakan Pelatihan cagur polisi kanjut</p>
+        <a href="soon.html" class="btn btn-main">Minta Penawaran ➝</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <h2 class="fw-bold">MOTIVATION TRAINING</h2>
+    <p>Program Motivation Training bertujuan untuk upgrade skills...</p>
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+    <h2 class="fw-bold">SALES MARKETING TRAINING</h2>
+    <p>Program Sales Marketing Training bertujuan memberikan boosting...</p>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="container">
+    <h2 class="fw-bold">PUBLIC SPEAKING - COMMUNICATION TRAINING</h2>
+    <p>Mendukung para profesional untuk menguasai teknik komunikasi...</p>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="text-center py-5 bg-light">
+  <div class="container">
+    <h2>Rasakan Training Dengan Motivator Indonesia!</h2>
+    <p>Segera konsultasikan paket penawaran!</p>
+    <a href="soon.html" class="btn btn-main">Hubungi Kami</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3">
+  <p>&copy; 2025 Cagur by iRunnn Training. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+<script>
+    window.addEventListener("load", function() {
+      const loading = document.getElementById("loading");
+      const content = document.getElementById("content");
+  
+      // Setelah 1.5 detik, mulai fadeOut
+      setTimeout(() => {
+        loading.classList.remove("animate__fadeIn");
+        loading.classList.add("animate__fadeOut");
+  
+        // setelah fadeOut selesai, tampilkan konten
+        loading.addEventListener("animationend", () => {
+          loading.style.display = "none";
+          content.style.display = "block";
+          content.classList.add("animate__fadeIn");
+        }, { once: true });
+      }, 1500);
+    });
+  </script>
+</html>
